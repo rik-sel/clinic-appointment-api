@@ -21,6 +21,12 @@ prebuilt Docker image named clinic-fastapi-base:1.0.
 - Docker
 - Git
 
+## Authentication
+- Test account
+- Login endpoint
+- Protected endpoints
+- This approach is for Educational Purposes only
+
 ## How to Run
 docker compose up --build
 
